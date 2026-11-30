@@ -1,33 +1,46 @@
 # AhmedKotb349.github.io
 
-Source for my personal portfolio site — live at **[ahmedkotb349.github.io](https://ahmedkotb349.github.io)**, also mirrored on Vercel. This repo also hosts my CV/resume files and certificates, served directly as static assets.
+Source for my personal portfolio site — live at **[ahmedkotb349.github.io](https://ahmedkotb349.github.io)**, mirrored on Vercel. The repo also hosts my CV/resume files and certificates, served directly as static assets.
 
-## 🔗 Live Pages
+## 🔗 Live pages
 
 | Page | URL | Purpose |
 |---|---|---|
-| Full Portfolio | [`/index.html`](https://ahmedkotb349.github.io/index.html) | Main site — about, skills, certifications, projects, freelance CTA, contact |
-| CV Page | [`/cv.html`](https://ahmedkotb349.github.io/cv.html) | Formatted on-page resume view |
+| Full Portfolio | [`/index.html`](https://ahmedkotb349.github.io/index.html) | About, skills, certifications, projects, freelance, contact |
+| CV Page | [`/cv.html`](https://ahmedkotb349.github.io/cv.html) | Formatted on-page CV |
 | Brief Version | [`/brief.html`](https://ahmedkotb349.github.io/brief.html) | Condensed one-screen landing page |
-| Freelance Services | [`/freelance.html`](https://ahmedkotb349.github.io/freelance.html) | Security assessment & landing-page build service listings |
+| Freelance Services | [`/freelance.html`](https://ahmedkotb349.github.io/freelance.html) | Security assessment & landing-page build services |
 
-All four pages share one design system (dark/light theme, toggled via the Control Panel burger menu in the nav) and cross-link to each other.
+All four pages share one design system: dark/light theme, a left-side **Control Panel** (burger menu), per-section glow backgrounds and an interactive particle-network canvas that reacts to the mouse.
 
-## 📄 Documents
+## 📄 CV & resume files
 
 | File | Description |
 |---|---|
 | `Ahmed_Kotb_CV.pdf` | One-page CV with clickable links — for on-screen viewing |
-| `Ahmed_Kotb_CV_Print.pdf` | One-page CV with no hyperlinks, GitHub/LinkedIn as full plain-text URLs — for hard-copy printing |
-| `Ahmed_Kotb_Full_Resume.docx` | Comprehensive multi-page resume covering every project, certification, and training |
-| `Ahmed_Kotb_ATS_CV.txt` | Plain-text, ATS-parser-friendly version |
-| `ICTHUB.pdf` | AI & Prompt Engineering Scholarship certificate — ICTHub Egypt (May 8, 2026) |
-| `Learn the Latest Tech Skills; Advance Your Career - Udacity.pdf` | AWS AI Practitioner certificate — Udacity |
-| `NTI_Ambassadors.pdf` | NTI AI Ambassadors certificate — National Telecommunication Institute (Sep 5, 2026) |
-| `NTI_PeneTest.pdf` | NTI Penetration Testing & Application Security certificate — National Telecommunication Institute (Sep 22, 2026) |
+| `Ahmed_Kotb_CV_Print.pdf` | One-page CV without hyperlinks (GitHub and LinkedIn written out in full) — for printing |
+| `Ahmed_Kotb_Resume.pdf` | Full multi-page resume |
+| `Ahmed_Kotb_ATS_CV.txt` | Plain-text, ATS-friendly version |
 
-The site links to these directly (e.g. `ahmedkotb349.github.io/Ahmed_Kotb_CV.pdf`) since GitHub Pages serves them with the correct content type for in-browser viewing — unlike `raw.githubusercontent.com`, which forces a download.
+## 🏆 Certificates
+
+| File | Certificate | Date |
+|---|---|---|
+| `AWS.pdf` | AWS AI Practitioner — Udacity | May 3, 2026 |
+| `ICTHUB.pdf` | AI & Prompt Engineering Scholarship — ICTHub Egypt | May 8, 2026 |
+| `NTI_Ambassadors.pdf` | Artificial Intelligence Ambassadors Program — NTI | Sep 5, 2026 |
+| `NTI_PeneTest.pdf` | Cybersecurity Academy (Undergraduate Level) 2026 — Penetration Testing & Application Security — NTI | Sep 22, 2026 |
+| `ITI_Angular.pdf` | Web Development using Angular (144 hrs) — ITI | Aug 15 – Sep 7, 2026 |
+
+The pages link to these files through `ahmedkotb349.github.io/...` (not `raw.githubusercontent.com`, which forces a download instead of opening the PDF).
+
+## 🎨 Design system
+
+- **Fonts:** Syne (headings) · Space Mono (labels and code accents)
+- **Palette:** teal · blue · copper · rose · red · gold — deliberately no purple
+- **Themes:** dark and light, toggled from the Control Panel and remembered in `localStorage`
+- **Control Panel:** navigation, reading progress, fullscreen, print/export (respects the active theme)
 
 ---
 
-📬 **Contact:** [akotb4749@gmail.com](mailto:akotb4749@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-kotb-ak349/) · [GitHub](https://github.com/AhmedKotb349)
+📬 [akotb4749@gmail.com](mailto:akotb4749@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmedkotb349) · [GitHub](https://github.com/AhmedKotb349)
